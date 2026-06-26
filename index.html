@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio Profissional | Eduardo Costa</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Importando ícones modernos (FontAwesome) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Cabeçalho / Menu de Navegação -->
+    <header>
+        <nav class="container">
+            <div class="logo">Eduardo.Dev</div>
+            <ul>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#redes-sociais">Contato</a></li>
+                <li><a href="#api-services">Serviços API</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Seção 1: Apresentação (Cartão de Visita) -->
+    <section id="sobre">
+        <div class="container sobre-container">
+            <div class="sobre-img">
+                <img src="minha=foto.jpeg">alt="minha foto"
+            </div>
+            <div class="sobre-texto">
+                <h1>Olá, eu sou o <span class="destaque">Eduardo Costa</span> 👋</h1>
+                <p class="subtitulo">Acadêmico de Análise e Desenvolvimento de Sistemas</p>
+                <p>Seja bem-vindo à minha Landing Page pessoal desenvolvida para a disciplina de <strong>Frontend Design Engineering</strong> na UNIFASIPE[cite: 1]. Este projeto une design responsivo com consumo de APIs públicas[cite: 1].</p>
+                <a href="#api-services" class="btn-principal">Ver Demonstrações</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção 2: Redes Sociais -->
+    <section id="redes-sociais">
+        <div class="container">
+            <h2><i class="fa-solid fa-share-nodes"></i> Conecte-se Comigo</h2>
+            <p class="section-desc">Me acompanhe nas redes e plataformas profissionais abaixo[cite: 1].</p>
+            <div class="links-redes">
+                <!-- SEU GITHUB REAL -->
+                <a href="https://github.com/Duzzinxp/Eduardo-costa.git" target="_blank" class="rede-card github">
+                    <i class="fa-brands fa-github"></i>
+                    <span>GitHub</span>
+                </a>
+                <!-- SEU LINKEDIN REAL -->
+                <a href="https://www.linkedin.com/in/eduardo-costa-96a303391" target="_blank" class="rede-card linkedin">
+                    <i class="fa-brands fa-linkedin"></i>
+                    <span>LinkedIn</span>
+                </a>
+                <!-- SEU INSTAGRAM REAL -->
+                <a href="https://www.instagram.com/duzzin_xp?igsh=MTk0Z2RiY3RqeWlqMw==" target="_blank" class="rede-card instagram">
+                    <i class="fa-brands fa-instagram"></i>
+                    <span>Instagram</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção 3: Integração com BrasilAPI (3 Serviços) -->
+    <section id="api-services">
+        <div class="container">
+            <h2><i class="fa-solid fa-globe"></i> Integração BrasilAPI</h2>
+            <p class="section-desc">Consumindo serviços de forma síncrona diretamente de <a href="https://brasilapi.com.br/" target="_blank">brasilapi.com.br</a>[cite: 1].</p>
+
+            <div class="api-grid">
+                <!-- Rota 1: CEP -->
+                <div class="api-card">
+                    <img src="https://images.unsplash.com/photo-1524661135-423995f22d0b?auto=format&fit=crop&w=400&h=200&q=80" alt="Localização" class="card-img">
+                    <div class="card-corpo">
+                        <h3><i class="fa-solid fa-map-location-dot"></i> Consulta de CEP</h3>
+                        <p>Busque endereços completos de forma instantânea em todo o Brasil[cite: 1].</p>
+                        <input type="text" id="cep-input" placeholder="Digite o CEP (Ex: 78550000)">
+                        <button onclick="buscarCEP()">Consultar</button>
+                        <div id="cep-resultado" class="resultado"></div>
+                    </div>
+                </div>
+
+                <!-- Rota 2: Bancos -->
+                <div class="api-card">
+                    <img src="https://images.unsplash.com/photo-1559526324-4b87b5e36e44?auto=format&fit=crop&w=400&h=200&q=80" alt="Finanças" class="card-img">
+                    <div class="card-corpo">
+                        <h3><i class="fa-solid fa-building-columns"></i> Cód. de Bancos</h3>
+                        <p>Encontre a razão social e informações de compensação do sistema bancário.</p>
+                        <input type="number" id="banco-input" placeholder="Digite o código (Ex: 1)">
+                        <button onclick="buscarBanco()">Consultar</button>
+                        <div id="banco-resultado" class="resultado"></div>
+                    </div>
+                </div>
+
+                <!-- Rota 3: Feriados Nacionais -->
+                <div class="api-card">
+                    <img src="https://images.unsplash.com/photo-1506784983877-45594efa4cbe?auto=format&fit=crop&w=400&h=200&q=80" alt="Calendário" class="card-img">
+                    <div class="card-corpo">
+                        <h3><i class="fa-solid fa-calendar-days"></i> Feriados Nacionais</h3>
+                        <p>Descubra os principais feriados nacionais de qualquer ano informado[cite: 1].</p>
+                        <input type="number" id="ano-input" value="2026">
+                        <button onclick="buscarFeriados()">Consultar</button>
+                        <div id="feriados-resultado" class="resultado"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 - Desenvolvido por Eduardo Costa para a Disciplina de Frontend[cite: 1]</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
