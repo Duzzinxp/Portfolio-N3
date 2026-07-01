@@ -290,3 +290,19 @@ footer {
     padding: 35px;
     border-top: 1px solid rgba(255, 255, 255, 0.03);
 }
+/* ... outros estilos que já existem ... */
+
+        /* Estilo para a foto de perfil */
+        .foto-perfil {
+            width: 150px;           /* Tamanho da foto */
+            height: 150px;          /* Manter igual para ser um quadrado */
+            border-radius: 50%;     /* Deixa a imagem redonda */
+            object-fit: cover;     /* Garante que a imagem não distorça ao cortar */
+            border: 4px solid #00ff7f; /* Uma borda verde para combinar */
+            margin-bottom: 20px;    /* Espaço abaixo da foto */
+            display: block;        /* Garante que a imagem se comporte como um bloco */
+            margin-left: auto;      /* Centraliza horizontalmente */
+            margin-right: auto;
+        }
+
+        /* ... continue o resto do seu CSS ... */

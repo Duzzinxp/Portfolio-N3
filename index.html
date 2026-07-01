@@ -3,115 +3,223 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfólio Profissional | Eduardo Costa</title>
-    <link rel="stylesheet" href="style.css">
-    <!-- Importando ícones modernos (FontAwesome) -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <title>Meu Portfólio - N3</title>
+    <style>
+
+        
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #1a1a1a;
+            color: white;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Menu Superior */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 50px;
+            background-color: #111;
+        }
+        .logo {
+            color: #00ff7f;
+            font-weight: bold;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        /* Seção de Apresentação / Contato */
+        .apresentacao {
+            padding: 60px 50px;
+            max-width: 800px;
+        }
+        .apresentacao h1 {
+            font-size: 48px;
+            margin-bottom: 10px;
+        }
+        .apresentacao h3 {
+            color: #aaa;
+            margin-bottom: 20px;
+        }
+        .redes-sociais a {
+            display: inline-block;
+            margin-right: 15px;
+            color: #00ff7f;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /* Container das APIs (3 colunas) */
+        .api-container {
+            display: flex;
+            justify-content: space-between;
+            padding: 50px;
+            background-color: #151515;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        .api-box {
+            flex: 1;
+            min-width: 250px;
+            background-color: #222;
+            padding: 20px;
+            border-radius: 5px;
+        }
+        .api-box h2 {
+            font-size: 28px;
+            margin-bottom: 5px;
+        }
+        .api-box p {
+            color: #888;
+            font-size: 14px;
+            margin-bottom: 15px;
+        }
+        .api-box input {
+            padding: 8px;
+            border: none;
+            border-radius: 4px;
+            width: 60%;
+            margin-right: 5px;
+        }
+        .api-box button {
+            padding: 8px 15px;
+            background-color: #28a745;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        /* Caixa de texto simples para mostrar o resultado */
+        .resultado-texto {
+            margin-top: 15px;
+            font-size: 14px;
+            color: #00ff7f;
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: #666;
+            font-size: 14px;
+        }
+    </style>
 </head>
 <body>
 
-    <!-- Cabeçalho / Menu de Navegação -->
+    <!-- Menu Superior -->
     <header>
-        <nav class="container">
-            <div class="logo">Eduardo.Dev</div>
-            <ul>
-                <li><a href="#sobre">Sobre</a></li>
-                <li><a href="#redes-sociais">Contato</a></li>
-                <li><a href="#api-services">Serviços API</a></li>
-            </ul>
+        <div class="logo">Análise e Desen. de Sistemas</div>
+        <nav>
+            <a href="#">Início</a>
+            <a href="https://github.com/Duzzinxp/Eduardo-costa" target="_blank">Repositório GitHub</a>
         </nav>
     </header>
 
-    <!-- Seção 1: Apresentação (Cartão de Visita) -->
-    <section id="sobre">
-        <div class="container sobre-container">
-            <div class="sobre-img">
-                <img src="minha=foto.jpeg">alt="minha foto"
-            </div>
-            <div class="sobre-texto">
-                <h1>Olá, eu sou o <span class="destaque">Eduardo Costa</span> 👋</h1>
-                <p class="subtitulo">Acadêmico de Análise e Desenvolvimento de Sistemas</p>
-                <p>Seja bem-vindo à minha Landing Page pessoal desenvolvida para a disciplina de <strong>Frontend Design Engineering</strong> na UNIFASIPE[cite: 1]. Este projeto une design responsivo com consumo de APIs públicas[cite: 1].</p>
-                <a href="#api-services" class="btn-principal">Ver Demonstrações</a>
-            </div>
+    <!-- Seção de Apresentação -->
+    <section class="apresentacao">
+        <h1>Sessão Contato</h1>
+        <h3>Olá, eu sou o Eduardo Costa</h3>
+        <p>Este é o meu site de apresentação pessoal desenvolvido para a matéria de Frontend Design Engineering. Abaixo você pode testar as integrações com a BrasilAPI.</p>
+        
+        <!-- Links das Redes Sociais atualizados -->
+        <div class="redes-sociais">
+            <a href="https://github.com/Duzzinxp/Eduardo-costa" target="_blank">GitHub</a>
+            <a href="https://linkedin.com/" target="_blank">Eduardo Costa | LinkedIn</a>
+            <a href="https://www.instagram.com/duzzin_xp?igsh=MTk0Z2RiY3RqeWlqMw%3D%3D" target="_blank">Instagram</a>
         </div>
     </section>
 
-    <!-- Seção 2: Redes Sociais -->
-    <section id="redes-sociais">
-        <div class="container">
-            <h2><i class="fa-solid fa-share-nodes"></i> Conecte-se Comigo</h2>
-            <p class="section-desc">Me acompanhe nas redes e plataformas profissionais abaixo[cite: 1].</p>
-            <div class="links-redes">
-                <!-- SEU GITHUB REAL -->
-                <a href="https://github.com/Duzzinxp/Eduardo-costa.git" target="_blank" class="rede-card github">
-                    <i class="fa-brands fa-github"></i>
-                    <span>GitHub</span>
-                </a>
-                <!-- SEU LINKEDIN REAL -->
-                <a href="https://www.linkedin.com/in/eduardo-costa-96a303391" target="_blank" class="rede-card linkedin">
-                    <i class="fa-brands fa-linkedin"></i>
-                    <span>LinkedIn</span>
-                </a>
-                <!-- SEU INSTAGRAM REAL -->
-                <a href="https://www.instagram.com/duzzin_xp?igsh=MTk0Z2RiY3RqeWlqMw==" target="_blank" class="rede-card instagram">
-                    <i class="fa-brands fa-instagram"></i>
-                    <span>Instagram</span>
-                </a>
-            </div>
+    <!-- Seção de Integração com as 3 rotas da BrasilAPI -->
+    <section class="api-container">
+        
+        <!-- Rota 1: CEP -->
+        <div class="api-box">
+            <h2>Consulta CEP</h2>
+            <p>Integração com API do API-BRASIL</p>
+            <input type="text" id="cepInput" placeholder="Ex: 78550000">
+            <button onclick="buscarCEP()">Consultar</button>
+            <div class="resultado-texto" id="resultadoCep"></div>
         </div>
-    </section>
 
-    <!-- Seção 3: Integração com BrasilAPI (3 Serviços) -->
-    <section id="api-services">
-        <div class="container">
-            <h2><i class="fa-solid fa-globe"></i> Integração BrasilAPI</h2>
-            <p class="section-desc">Consumindo serviços de forma síncrona diretamente de <a href="https://brasilapi.com.br/" target="_blank">brasilapi.com.br</a>[cite: 1].</p>
-
-            <div class="api-grid">
-                <!-- Rota 1: CEP -->
-                <div class="api-card">
-                    <img src="https://images.unsplash.com/photo-1524661135-423995f22d0b?auto=format&fit=crop&w=400&h=200&q=80" alt="Localização" class="card-img">
-                    <div class="card-corpo">
-                        <h3><i class="fa-solid fa-map-location-dot"></i> Consulta de CEP</h3>
-                        <p>Busque endereços completos de forma instantânea em todo o Brasil[cite: 1].</p>
-                        <input type="text" id="cep-input" placeholder="Digite o CEP (Ex: 78550000)">
-                        <button onclick="buscarCEP()">Consultar</button>
-                        <div id="cep-resultado" class="resultado"></div>
-                    </div>
-                </div>
-
-                <!-- Rota 2: Bancos -->
-                <div class="api-card">
-                    <img src="https://images.unsplash.com/photo-1559526324-4b87b5e36e44?auto=format&fit=crop&w=400&h=200&q=80" alt="Finanças" class="card-img">
-                    <div class="card-corpo">
-                        <h3><i class="fa-solid fa-building-columns"></i> Cód. de Bancos</h3>
-                        <p>Encontre a razão social e informações de compensação do sistema bancário.</p>
-                        <input type="number" id="banco-input" placeholder="Digite o código (Ex: 1)">
-                        <button onclick="buscarBanco()">Consultar</button>
-                        <div id="banco-resultado" class="resultado"></div>
-                    </div>
-                </div>
-
-                <!-- Rota 3: Feriados Nacionais -->
-                <div class="api-card">
-                    <img src="https://images.unsplash.com/photo-1506784983877-45594efa4cbe?auto=format&fit=crop&w=400&h=200&q=80" alt="Calendário" class="card-img">
-                    <div class="card-corpo">
-                        <h3><i class="fa-solid fa-calendar-days"></i> Feriados Nacionais</h3>
-                        <p>Descubra os principais feriados nacionais de qualquer ano informado[cite: 1].</p>
-                        <input type="number" id="ano-input" value="2026">
-                        <button onclick="buscarFeriados()">Consultar</button>
-                        <div id="feriados-resultado" class="resultado"></div>
-                    </div>
-                </div>
-            </div>
+        <!-- Rota 2: CNPJ -->
+        <div class="api-box">
+            <h2>Consulta CNPJ</h2>
+            <p>Integração com API do API-BRASIL</p>
+            <input type="text" id="cnpjInput" placeholder="Digite o CNPJ">
+            <button onclick="buscarCNPJ()">Consultar</button>
+            <div class="resultado-texto" id="resultadoCnpj"></div>
         </div>
+
+        <!-- Rota 3: DDD -->
+        <div class="api-box">
+            <h2>Consulta DDD</h2>
+            <p>Integração com API do API-BRASIL</p>
+            <input type="text" id="dddInput" placeholder="Digite o DDD (Ex: 66)">
+            <button onclick="buscarDDD()">Consultar</button>
+            <div class="resultado-texto" id="resultadoDdd"></div>
+        </div>
+
     </section>
 
     <footer>
-        <p>&copy; 2026 - Desenvolvido por Eduardo Costa para a Disciplina de Frontend[cite: 1]</p>
+        <p>Desenvolvido por Eduardo Costa - UNIFASIPE 2026</p>
     </footer>
 
-    <script src="script.js"></script>
+    <!-- Lógica simples em JavaScript -->
+    <script>
+        function buscarCEP() {
+            var cep = document.getElementById('cepInput').value;
+            
+            fetch('https://brasilapi.com.br/api/cep/v1/' + cep)
+                .then(function(resposta) {
+                    return resposta.json();
+                })
+                .then(function(dados) {
+                    document.getElementById('resultadoCep').innerText = "Cidade: " + dados.city + " - " + dados.state;
+                });
+        }
+
+        function buscarCNPJ() {
+            var cnpj = document.getElementById('cnpjInput').value;
+            
+            fetch('https://brasilapi.com.br/api/cnpj/v1/' + cnpj)
+                .then(function(resposta) {
+                    return resposta.json();
+                })
+                .then(function(dados) {
+                    document.getElementById('resultadoCnpj').innerText = "Empresa: " + dados.razao_social;
+                });
+        }
+
+        function buscarDDD() {
+            var ddd = document.getElementById('dddInput').value;
+            
+            fetch('https://brasilapi.com.br/api/ddd/v1/' + ddd)
+                .then(function(resposta) {
+                    return resposta.json();
+                })
+                .then(function(dados) {
+                    document.getElementById('resultadoDdd').innerText = "Estado do DDD: " + dados.state;
+                });
+        }
+    </script>
 </body>
 </html>
+<!-- Seção de Apresentação -->
+    <section class="apresentacao">
+        <h1>Sessão Contato</h1>
+        <h3>Olá, eu sou o Eduardo Costa</h3>
+        <!-- Seção de Apresentação -->
+    <section class="apresentacao">
+        <!-- ADICIONE ESTA LINHA AQUI -->
+        <img src="duzzin.jpeg" alt="Foto de Eduardo Costa" class="foto-perfil">
+
+        <h1>Sessão Contato</h1>
+        <h3>Olá, eu sou o Eduardo Costa</h3>
